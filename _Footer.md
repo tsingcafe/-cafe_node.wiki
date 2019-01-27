@@ -49,4 +49,4 @@ variableName: [
 },
 success: true
 }`
-### 4、
+### 4、中心节点数据库指定到ailiyun数据库cafecentral，后期会根据中心节点路由到配置数据库地址。
