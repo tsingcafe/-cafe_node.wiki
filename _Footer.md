@@ -50,3 +50,6 @@ variableName: [
 success: true
 }`
 ### 4、中心节点数据库指定到ailiyun数据库cafecentral，后期会根据中心节点路由到配置数据库地址。
+
+### 5、增加平行模式下多参数接口：web/get/mfs/part/multi，参数，checkbox 类型model = NCEI，入参为model = model, value=FGOALS-g2;HadCM3;ACCESS1-3。一个参数时value=ACCESS1-3，不可加 “；” 。例如：
+web/get/mfs/part/multi?model=model&value=FGOALS-g2;HadCM3;ACCESS1-3
